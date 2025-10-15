@@ -1,0 +1,14 @@
+C:\C#\C# oefeningen\Herhalingsstructuren\intro\intro\bin\Debug\net8.0\intro.exe
+C:\C#\C# oefeningen\Herhalingsstructuren\intro\intro\bin\Debug\net8.0\intro.deps.json
+C:\C#\C# oefeningen\Herhalingsstructuren\intro\intro\bin\Debug\net8.0\intro.runtimeconfig.json
+C:\C#\C# oefeningen\Herhalingsstructuren\intro\intro\bin\Debug\net8.0\intro.dll
+C:\C#\C# oefeningen\Herhalingsstructuren\intro\intro\bin\Debug\net8.0\intro.pdb
+C:\C#\C# oefeningen\Herhalingsstructuren\intro\intro\obj\Debug\net8.0\intro.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#\C# oefeningen\Herhalingsstructuren\intro\intro\obj\Debug\net8.0\intro.AssemblyInfoInputs.cache
+C:\C#\C# oefeningen\Herhalingsstructuren\intro\intro\obj\Debug\net8.0\intro.AssemblyInfo.cs
+C:\C#\C# oefeningen\Herhalingsstructuren\intro\intro\obj\Debug\net8.0\intro.csproj.CoreCompileInputs.cache
+C:\C#\C# oefeningen\Herhalingsstructuren\intro\intro\obj\Debug\net8.0\intro.dll
+C:\C#\C# oefeningen\Herhalingsstructuren\intro\intro\obj\Debug\net8.0\refint\intro.dll
+C:\C#\C# oefeningen\Herhalingsstructuren\intro\intro\obj\Debug\net8.0\intro.pdb
+C:\C#\C# oefeningen\Herhalingsstructuren\intro\intro\obj\Debug\net8.0\intro.genruntimeconfig.cache
+C:\C#\C# oefeningen\Herhalingsstructuren\intro\intro\obj\Debug\net8.0\ref\intro.dll
